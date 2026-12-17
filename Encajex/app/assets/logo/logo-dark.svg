@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 290 64"
+     fill="none">
+
+    <rect
+        x="2"
+        y="2"
+        width="60"
+        height="60"
+        rx="15"
+        fill="#7C3AED"
+    />
+
+    <path
+        d="M14 14H35V25H25V39H14V14Z"
+        fill="#FFFFFF"
+    />
+
+    <path
+        d="M39 14H50V50H14V43H29V29H39V14Z"
+        fill="#C4B5FD"
+    />
+
+    <text
+        x="78"
+        y="46"
+        font-family="Plus Jakarta Sans, Arial, sans-serif"
+        font-size="40"
+        font-weight="800"
+        letter-spacing="-2"
+        fill="#F8FAFC"
+    >Encaje<tspan fill="#A78BFA">x</tspan></text>
+
+</svg>

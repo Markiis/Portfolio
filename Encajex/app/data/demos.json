@@ -1,0 +1,91 @@
+{
+    "encajex": 1,
+    "projects": [
+        {
+            "name": "Demo · Habitación con estudio",
+            "width": 400,
+            "depth": 300,
+            "objects": [
+                {
+                    "name": "Cama",
+                    "x": 10,
+                    "y": 10,
+                    "width": 150,
+                    "depth": 200,
+                    "color": "#7c3aed",
+                    "locked": false
+                },
+                {
+                    "name": "Mesilla",
+                    "x": 170,
+                    "y": 10,
+                    "width": 45,
+                    "depth": 40,
+                    "color": "#0d9488",
+                    "locked": false
+                },
+                {
+                    "name": "Escritorio",
+                    "x": 260,
+                    "y": 10,
+                    "width": 130,
+                    "depth": 65,
+                    "color": "#3b82f6",
+                    "locked": false
+                },
+                {
+                    "name": "Silla",
+                    "x": 300,
+                    "y": 85,
+                    "width": 50,
+                    "depth": 50,
+                    "color": "#0d9488",
+                    "locked": false
+                },
+                {
+                    "name": "Armario",
+                    "x": 210,
+                    "y": 230,
+                    "width": 180,
+                    "depth": 60,
+                    "color": "#7c3aed",
+                    "locked": true
+                }
+            ]
+        },
+        {
+            "name": "Demo · Reto de maletero",
+            "width": 110,
+            "depth": 90,
+            "objects": [
+                {
+                    "name": "Maleta",
+                    "x": 0,
+                    "y": 0,
+                    "width": 70,
+                    "depth": 45,
+                    "color": "#7c3aed",
+                    "locked": false
+                },
+                {
+                    "name": "Caja",
+                    "x": 0,
+                    "y": 0,
+                    "width": 40,
+                    "depth": 30,
+                    "color": "#3b82f6",
+                    "locked": false
+                },
+                {
+                    "name": "Mochila",
+                    "x": 0,
+                    "y": 0,
+                    "width": 35,
+                    "depth": 25,
+                    "color": "#0d9488",
+                    "locked": false
+                }
+            ]
+        }
+    ]
+}

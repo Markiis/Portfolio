@@ -1,0 +1,234 @@
+/* Iconos con color adaptable */
+
+.icon-mask {
+    display: inline-block;
+    width: var(--icon-size-md);
+    height: var(--icon-size-md);
+    flex-shrink: 0;
+    background-color: currentcolor;
+    mask-position: center;
+    mask-repeat: no-repeat;
+    mask-size: contain;
+}
+
+.icon-mask.icon-sm {
+    width: var(--icon-size-sm);
+    height: var(--icon-size-sm);
+}
+
+.icon-mask.icon-lg {
+    width: var(--icon-size-lg);
+    height: var(--icon-size-lg);
+}
+
+.icon-plus {
+    mask-image: url("../assets/icons/lucide/plus.svg");
+}
+
+.icon-check {
+    mask-image: url("../assets/icons/lucide/check.svg");
+}
+
+.icon-close {
+    mask-image: url("../assets/icons/lucide/x.svg");
+}
+
+.icon-save {
+    mask-image: url("../assets/icons/lucide/save.svg");
+}
+
+.icon-undo {
+    mask-image: url("../assets/icons/lucide/undo-2.svg");
+}
+
+.icon-redo {
+    mask-image: url("../assets/icons/lucide/redo-2.svg");
+}
+
+.icon-rotate {
+    mask-image: url("../assets/icons/lucide/rotate-cw.svg");
+}
+
+.icon-trash {
+    mask-image: url("../assets/icons/lucide/trash-2.svg");
+}
+
+.icon-grid {
+    mask-image: url("../assets/icons/lucide/grid-2x2.svg");
+}
+
+.icon-info {
+    mask-image: url("../assets/icons/lucide/info.svg");
+}
+
+.icon-warning {
+    mask-image: url("../assets/icons/lucide/triangle-alert.svg");
+}
+
+.icon-success {
+    mask-image: url("../assets/icons/lucide/circle-check.svg");
+}
+
+.icon-error {
+    mask-image: url("../assets/icons/lucide/circle-x.svg");
+}
+
+.icon-zoom-in {
+    mask-image: url("../assets/icons/lucide/zoom-in.svg");
+}
+
+.icon-zoom-out {
+    mask-image: url("../assets/icons/lucide/zoom-out.svg");
+}
+
+/* Adaptaciones específicas del tema oscuro */
+
+[data-theme="dark"] .icon-btn.is-active,
+[data-theme="dark"] .icon-btn[aria-pressed="true"] {
+    color: var(--color-primary-soft);
+}
+
+[data-theme="dark"] .btn-primary:active {
+    background-color: #5b21b6;
+}
+
+[data-theme="dark"] .btn-danger:hover {
+    background-color: #b91c1c;
+}
+
+[data-theme="dark"] .setup-status .icon {
+    filter: invert(1);
+}
+
+/* Selector de apariencia */
+
+.theme-selector {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.theme-selector .form-control {
+    width: auto;
+    min-width: 120px;
+    min-height: var(--control-height-sm);
+}
+
+/* Texto accesible visualmente oculto */
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    border: 0;
+    margin: -1px;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.icon-settings {
+    mask-image: url("../assets/icons/lucide/settings.svg");
+}
+
+.icon-menu {
+    mask-image: url("../assets/icons/lucide/menu.svg");
+}
+
+.icon-lock {
+    mask-image: url("../assets/icons/lucide/lock.svg");
+}
+
+.icon-folder {
+    mask-image: url("../assets/icons/lucide/folder.svg");
+}
+
+.icon-help {
+    mask-image: url("../assets/icons/lucide/circle-help.svg");
+}
+
+.icon-arrow-right {
+    mask-image: url("../assets/icons/lucide/arrow-right.svg");
+}
+
+.icon-ruler {
+    mask-image: url("../assets/icons/lucide/ruler.svg");
+}
+
+/* Iconos de plantillas */
+
+.icon-bed-double {
+    mask-image: url("../assets/icons/lucide/bed-double.svg");
+}
+
+.icon-sofa {
+    mask-image: url("../assets/icons/lucide/sofa.svg");
+}
+
+.icon-car {
+    mask-image: url("../assets/icons/lucide/car.svg");
+}
+
+.icon-monitor {
+    mask-image: url("../assets/icons/lucide/monitor.svg");
+}
+
+.icon-box {
+    mask-image: url("../assets/icons/lucide/box.svg");
+}
+
+.icon-package {
+    mask-image: url("../assets/icons/lucide/package.svg");
+}
+
+.icon-square {
+    mask-image: url("../assets/icons/lucide/square.svg");
+}
+
+.icon-clock {
+    mask-image: url("../assets/icons/lucide/clock.svg");
+}
+
+/* Iconos de páginas interiores */
+
+.icon-arrow-left {
+    mask-image: url("../assets/icons/lucide/arrow-left.svg");
+}
+
+.icon-search {
+    mask-image: url("../assets/icons/lucide/search.svg");
+}
+
+.icon-folder-open {
+    mask-image: url("../assets/icons/lucide/folder-open.svg");
+}
+
+.icon-layers {
+    mask-image: url("../assets/icons/lucide/layers.svg");
+}
+
+.icon-download {
+    mask-image: url("../assets/icons/lucide/download.svg");
+}
+
+.icon-upload {
+    mask-image: url("../assets/icons/lucide/upload.svg");
+}
+
+.icon-sun {
+    mask-image: url("../assets/icons/lucide/sun.svg");
+}
+
+.icon-moon {
+    mask-image: url("../assets/icons/lucide/moon.svg");
+}
+
+.icon-move {
+    mask-image: url("../assets/icons/lucide/move.svg");
+}
+
+
+.icon-warehouse {
+    mask-image: url("../assets/icons/lucide/warehouse.svg");
+}

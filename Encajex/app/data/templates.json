@@ -1,0 +1,74 @@
+[
+    {
+        "id": "bedroom",
+        "name": "Habitación",
+        "description": "Distribuye tu mobiliario y aprovecha cada rincón.",
+        "width": 400,
+        "depth": 300,
+        "icon": "bed-double",
+        "color": "violet"
+    },
+    {
+        "id": "living-room",
+        "name": "Salón",
+        "description": "Encuentra la distribución ideal para tu salón.",
+        "width": 500,
+        "depth": 400,
+        "icon": "sofa",
+        "color": "blue"
+    },
+    {
+        "id": "trunk",
+        "name": "Maletero",
+        "description": "Comprueba si cabe todo antes de viajar.",
+        "width": 100,
+        "depth": 90,
+        "icon": "car",
+        "color": "amber"
+    },
+    {
+        "id": "desk",
+        "name": "Escritorio",
+        "description": "Organiza tu espacio de trabajo.",
+        "width": 140,
+        "depth": 70,
+        "icon": "monitor",
+        "color": "green"
+    },
+    {
+        "id": "wardrobe",
+        "name": "Armario",
+        "description": "Aprovecha mejor el espacio de almacenamiento.",
+        "width": 200,
+        "depth": 60,
+        "icon": "box",
+        "color": "pink"
+    },
+    {
+        "id": "storage",
+        "name": "Trastero",
+        "description": "Organiza cajas y objetos sin desperdiciar espacio.",
+        "width": 250,
+        "depth": 200,
+        "icon": "package",
+        "color": "cyan"
+    },
+    {
+        "id": "garage",
+        "name": "Garaje",
+        "description": "Planifica el espacio para vehículos y otros objetos.",
+        "width": 600,
+        "depth": 300,
+        "icon": "warehouse",
+        "color": "slate"
+    },
+    {
+        "id": "custom",
+        "name": "Personalizado",
+        "description": "Crea cualquier espacio con tus propias medidas.",
+        "width": null,
+        "depth": null,
+        "icon": "square",
+        "color": "neutral"
+    }
+]

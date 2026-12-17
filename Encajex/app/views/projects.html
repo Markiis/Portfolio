@@ -1,0 +1,61 @@
+<section class="page-view" id="projects-view" data-page="proyectos" hidden>
+    <div class="page-header">
+        <div class="page-header-row">
+            <h1 class="page-title">Mis proyectos</h1>
+
+            <a class="btn btn-primary" href="#nuevo-proyecto">
+                <span class="icon-mask icon-plus" aria-hidden="true"></span>
+                Nuevo proyecto
+            </a>
+        </div>
+
+        <p class="page-description">Consulta, organiza y recupera tus distribuciones.</p>
+    </div>
+
+    <span id="projects-count" class="sr-only" role="status"></span>
+    <div class="page-toolbar">
+        <div class="page-search">
+            <span class="icon-mask icon-search page-search-icon" aria-hidden="true"></span>
+
+            <input
+                class="form-control"
+                id="projects-search"
+                type="search"
+                placeholder="Buscar proyectos..."
+                aria-label="Buscar proyectos"
+                disabled
+            />
+        </div>
+
+        <select
+            class="form-control page-sort"
+            id="projects-sort"
+            aria-label="Ordenar proyectos"
+            disabled
+        >
+            <option value="recent">Más recientes</option>
+            <option value="oldest">Más antiguos</option>
+            <option value="name-asc">Nombre: A-Z</option>
+            <option value="name-desc">Nombre: Z-A</option>
+        </select>
+    </div>
+
+    <div class="page-empty" id="projects-empty">
+        <div class="page-empty-icon">
+            <span class="icon-mask icon-folder-open icon-lg" aria-hidden="true"></span>
+        </div>
+
+        <h2 class="page-empty-title">Todavía no tienes proyectos</h2>
+
+        <p class="page-empty-description">
+            Crea tu primera distribución y empieza a aprovechar mejor tus espacios.
+        </p>
+
+        <a class="btn btn-primary" href="#nuevo-proyecto">
+            <span class="icon-mask icon-plus" aria-hidden="true"></span>
+            Crear proyecto
+        </a>
+    </div>
+
+    <div class="recent-grid" id="projects-grid" hidden></div>
+</section>

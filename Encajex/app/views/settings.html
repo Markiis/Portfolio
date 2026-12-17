@@ -1,0 +1,114 @@
+<section class="page-view" id="settings-view" data-page="configuracion" hidden>
+    <div class="page-header">
+        <h1 class="page-title">Configuración</h1>
+
+        <p class="page-description">
+            Personaliza tu experiencia y gestiona las preferencias de Encajex.
+        </p>
+    </div>
+
+    <article class="card page-stack">
+        <h2 class="card-title">Apariencia</h2>
+
+        <div class="settings-row">
+            <div class="settings-row-content">
+                <label class="settings-label" for="settings-theme"> Tema de la aplicación </label>
+
+                <p class="settings-description">Selecciona la apariencia que prefieras utilizar.</p>
+            </div>
+
+            <div class="theme-selector">
+                <select class="form-control" id="settings-theme" data-theme-select>
+                    <option value="light">Claro</option>
+                    <option value="dark">Oscuro</option>
+                    <option value="system">Sistema</option>
+                </select>
+            </div>
+        </div>
+    </article>
+
+    <article class="card page-stack">
+        <h2 class="card-title">Unidades de medida</h2>
+
+        <div class="settings-row">
+            <div class="settings-row-content">
+                <span class="settings-label">Unidad predeterminada</span>
+
+                <p class="settings-description">
+                    Unidad utilizada para las dimensiones de los espacios.
+                </p>
+            </div>
+
+            <span class="badge badge-primary">Centímetros (cm)</span>
+        </div>
+    </article>
+
+    <article class="card page-stack">
+        <h2 class="card-title">Almacenamiento y privacidad</h2>
+
+        <div class="alert alert-info">
+            <span class="icon-mask icon-lock" aria-hidden="true"></span>
+
+            <div>
+                <p class="alert-title">Almacenamiento local</p>
+
+                <p>
+                    Encajex está diseñado para funcionar sin almacenar tus proyectos en servidores
+                    externos.
+                </p>
+            </div>
+        </div>
+
+        <div class="settings-row">
+            <div class="settings-row-content">
+                <span class="settings-label">Exportar copia de seguridad</span>
+
+                <p class="settings-description">Descarga todos tus proyectos en una copia ZIP.</p>
+            </div>
+
+            <button class="btn btn-secondary" type="button" disabled>
+                <span class="icon-mask icon-download" aria-hidden="true"></span>
+                Exportar ZIP
+            </button>
+        </div>
+
+        <hr class="divider" />
+
+        <div class="settings-row">
+            <div class="settings-row-content">
+                <span class="settings-label">Importar copia de seguridad</span>
+
+                <p class="settings-description">
+                    Recupera proyectos desde un ZIP o JSON de Encajex o
+                    <a href="data/demos.json" download="Encajex-demos.json"
+                        >descarga dos ejemplos de demostración</a
+                    >
+                    para importarlos.
+                </p>
+            </div>
+
+            <button class="btn btn-secondary" type="button" disabled>
+                <span class="icon-mask icon-upload" aria-hidden="true"></span>
+                Importar
+            </button>
+        </div>
+    </article>
+
+    <article class="card page-stack">
+        <h2 class="card-title">Acerca de Encajex</h2>
+
+        <div class="settings-row">
+            <div class="settings-row-content">
+                <span class="settings-label">Versión de la aplicación</span>
+
+                <p class="settings-description">Proyecto de planificación visual de espacios.</p>
+            </div>
+
+            <span class="badge" id="settings-version"></span>
+        </div>
+
+        <hr class="divider" />
+
+        <p class="card-description">Encajex · Siempre hay hueco para un último cambio</p>
+    </article>
+</section>

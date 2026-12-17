@@ -1,0 +1,237 @@
+<section class="hero">
+    <div class="hero-content">
+        <div class="hero-eyebrow">
+            <span class="hero-eyebrow-dot"></span>
+            Tu espacio, sin complicaciones
+        </div>
+
+        <h1 class="hero-title">
+            Siempre hay hueco para un
+            <span class="hero-highlight">último cambio</span>
+        </h1>
+
+        <p class="hero-description">
+            Comprueba si tus objetos caben, visualiza diferentes distribuciones y aprovecha mejor
+            tus espacios antes de mover nada.
+        </p>
+
+        <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#nuevo-proyecto" data-view="nuevo-proyecto">
+                <span class="icon-mask icon-plus" aria-hidden="true"></span>
+
+                Empezar a planificar
+            </a>
+
+            <a class="btn btn-secondary btn-lg" href="#comprobacion" data-view="comprobacion">
+                <span class="icon-mask icon-ruler" aria-hidden="true"></span>
+
+                ¿Cabe o no cabe?
+            </a>
+        </div>
+
+        <div class="hero-features">
+            <span class="hero-feature">
+                <span class="icon-mask icon-check icon-sm" aria-hidden="true"></span>
+                Sin registro
+            </span>
+
+            <span class="hero-feature">
+                <span class="icon-mask icon-check icon-sm" aria-hidden="true"></span>
+                Gratuito
+            </span>
+
+            <span class="hero-feature">
+                <span class="icon-mask icon-check icon-sm" aria-hidden="true"></span>
+                Datos privados
+            </span>
+        </div>
+    </div>
+
+    <!-- Ilustración del futuro editor -->
+
+    <div class="hero-visual">
+        <div class="hero-editor">
+            <div class="hero-editor-header">
+                <span class="hero-editor-title">
+                    <span class="icon-mask icon-grid" aria-hidden="true"></span>
+                    Mi habitación
+                </span>
+
+                <span class="badge badge-primary"> Vista 2D </span>
+            </div>
+
+            <div class="hero-editor-canvas">
+                <svg
+                    class="hero-floorplan"
+                    viewBox="0 0 420 340"
+                    role="img"
+                    aria-label="Ejemplo de distribución de una habitación con cama, escritorio y armario"
+                >
+                    <!-- Medición horizontal -->
+
+                    <path
+                        d="M40 20H380 M40 14V26 M380 14V26"
+                        fill="none"
+                        stroke="var(--color-measurement)"
+                        stroke-width="1"
+                    />
+
+                    <text
+                        x="210"
+                        y="12"
+                        text-anchor="middle"
+                        font-size="10"
+                        font-family="var(--font-family-mono)"
+                        fill="var(--color-measurement)"
+                    >
+                        400 cm
+                    </text>
+
+                    <!-- Espacio -->
+
+                    <rect
+                        x="40"
+                        y="35"
+                        width="340"
+                        height="255"
+                        rx="3"
+                        fill="var(--color-space)"
+                        stroke="var(--color-space-border)"
+                        stroke-width="3"
+                    />
+
+                    <!-- Cama -->
+
+                    <rect
+                        x="52"
+                        y="47"
+                        width="119"
+                        height="170"
+                        rx="5"
+                        fill="var(--color-object)"
+                        stroke="var(--color-object-border)"
+                        stroke-width="2"
+                    />
+
+                    <rect x="59" y="54" width="48" height="35" rx="4" fill="var(--color-space)" />
+
+                    <rect x="116" y="54" width="48" height="35" rx="4" fill="var(--color-space)" />
+
+                    <text
+                        x="111"
+                        y="150"
+                        text-anchor="middle"
+                        font-size="13"
+                        fill="var(--color-text)"
+                    >
+                        Cama
+                    </text>
+
+                    <!-- Escritorio -->
+
+                    <rect
+                        x="245"
+                        y="47"
+                        width="102"
+                        height="51"
+                        rx="4"
+                        fill="var(--color-object)"
+                        stroke="var(--color-object-border)"
+                        stroke-width="2"
+                    />
+
+                    <rect x="270" y="54" width="52" height="10" rx="2" fill="var(--color-space)" />
+
+                    <text
+                        x="296"
+                        y="83"
+                        text-anchor="middle"
+                        font-size="11"
+                        fill="var(--color-text)"
+                    >
+                        Escritorio
+                    </text>
+
+                    <!-- Silla -->
+
+                    <rect
+                        x="277"
+                        y="112"
+                        width="38"
+                        height="38"
+                        rx="8"
+                        fill="var(--color-primary-light)"
+                        stroke="var(--color-object-border)"
+                    />
+
+                    <!-- Armario -->
+
+                    <rect
+                        x="308"
+                        y="175"
+                        width="60"
+                        height="102"
+                        rx="3"
+                        fill="var(--color-object)"
+                        stroke="var(--color-object-border)"
+                        stroke-width="2"
+                    />
+
+                    <text
+                        x="338"
+                        y="226"
+                        text-anchor="middle"
+                        font-size="11"
+                        fill="var(--color-text)"
+                        transform="rotate(-90 338 226)"
+                    >
+                        Armario
+                    </text>
+
+                    <!-- Medición vertical -->
+
+                    <path
+                        d="M398 35V290 M392 35H404 M392 290H404"
+                        fill="none"
+                        stroke="var(--color-measurement)"
+                        stroke-width="1"
+                    />
+
+                    <text
+                        x="410"
+                        y="162"
+                        text-anchor="middle"
+                        font-size="10"
+                        font-family="var(--font-family-mono)"
+                        fill="var(--color-measurement)"
+                        transform="rotate(-90 410 162)"
+                    >
+                        300 cm
+                    </text>
+
+                    <!-- Estado del espacio -->
+
+                    <text
+                        x="210"
+                        y="318"
+                        text-anchor="middle"
+                        font-size="12"
+                        fill="var(--color-text-muted)"
+                    >
+                        Distribución de ejemplo
+                    </text>
+                </svg>
+            </div>
+
+            <div class="hero-editor-footer">
+                <span class="hero-editor-measurement"> 400 × 300 cm </span>
+
+                <span class="hero-fit-status">
+                    <span class="icon-mask icon-success icon-sm" aria-hidden="true"></span>
+
+                    Todo encaja
+                </span>
+            </div>
+        </div>
+    </div>
+</section>

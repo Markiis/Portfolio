@@ -1,0 +1,135 @@
+.studio {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 290px;
+    gap: 20px;
+    align-items: start;
+}
+
+.tools {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    margin-block: 12px;
+}
+
+#ed-board {
+    touch-action: none;
+    cursor: grab;
+    background: var(--color-editor-background);
+    border: 1px solid var(--color-border);
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+#ed-board svg {
+    display: block;
+    width: 100%;
+    height: clamp(340px, 57vh, 800px);
+    user-select: none;
+}
+
+#ed-board [data-index] {
+    cursor: move;
+}
+
+#ed-fields {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-block: 12px;
+}
+
+#ed-fields input {
+    width: 100%;
+    min-width: 0;
+    height: 44px;
+}
+
+#ed-fields input[type="color"] {
+    padding: 4px;
+}
+
+#ed-step {
+    width: 85px;
+    background: var(--color-surface);
+    color: inherit;
+    border: 1px solid var(--color-border);
+    padding: 8px;
+    border-radius: 8px;
+}
+
+#editor-view summary {
+    cursor: pointer;
+    font-weight: 700;
+    padding-block: 10px;
+}
+
+#editor-view :is(label, p, .btn) {
+    font-size: 0.875rem;
+}
+
+#editor-view .btn {
+    padding: 10px;
+    min-height: 44px;
+}
+
+#editor-view :is(aside, details, select, .studio > div) {
+    min-width: 0;
+    max-width: 100%;
+}
+
+#ed-status {
+    font-weight: 700;
+    padding-block: 10px;
+}
+
+#ed-status.invalid {
+    color: var(--color-text);
+    border-bottom: 3px solid #e11d48;
+}
+
+#ed-extra {
+    margin-top: 16px;
+}
+
+#ed-catalog {
+    display: grid;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+#ed-saved {
+    color: var(--color-text-secondary);
+    font-size: 0.85rem;
+}
+
+@media (width <= 850px) {
+    .studio {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    #ed-board svg {
+        height: 44svh;
+    }
+}
+
+#ed-extra dialog {
+    margin: auto;
+    width: min(94vw, 660px);
+    color: var(--color-text);
+    background: var(--color-surface);
+}
+
+#ed-extra dialog:not([open]) {
+    display: none;
+}
+
+#ed-extra dialog::backdrop {
+    background: rgb(15 23 42 / 70%);
+}
+
+#ed-extra svg {
+    width: 100%;
+    height: 50vh;
+}

@@ -1,0 +1,316 @@
+<body>
+    <section class="home-section" id="home-modes">
+        <div class="home-section-header">
+            <h2 class="home-section-title">¿Qué necesitas hacer?</h2>
+
+            <p class="home-section-description">
+                Elige la herramienta que mejor se adapte a tus necesidades.
+            </p>
+        </div>
+
+        <div class="mode-grid">
+            <!-- Comprobación rápida -->
+
+            <article class="mode-card mode-card-quick">
+                <div class="mode-card-visual">
+                    <span class="mode-card-badge"> Rápido y sencillo </span>
+
+                    <svg class="mode-illustration" viewBox="0 0 360 200" aria-hidden="true">
+                        <!-- Espacio disponible -->
+
+                        <rect
+                            x="65"
+                            y="35"
+                            width="230"
+                            height="140"
+                            rx="6"
+                            fill="var(--color-surface)"
+                            stroke="var(--color-info)"
+                            stroke-width="2"
+                            stroke-dasharray="6 4"
+                        />
+
+                        <!-- Objeto -->
+
+                        <rect
+                            x="105"
+                            y="65"
+                            width="150"
+                            height="80"
+                            rx="6"
+                            fill="var(--color-info-light)"
+                            stroke="var(--color-info)"
+                            stroke-width="2"
+                        />
+
+                        <!-- Medición horizontal -->
+
+                        <path
+                            d="M65 20H295 M65 14V26 M295 14V26"
+                            fill="none"
+                            stroke="var(--color-measurement)"
+                            stroke-width="1"
+                        />
+
+                        <text
+                            x="180"
+                            y="13"
+                            text-anchor="middle"
+                            font-size="11"
+                            font-family="var(--font-family-mono)"
+                            fill="var(--color-measurement)"
+                        >
+                            120 cm
+                        </text>
+
+                        <!-- Medición vertical -->
+
+                        <path
+                            d="M315 35V175 M309 35H321 M309 175H321"
+                            fill="none"
+                            stroke="var(--color-measurement)"
+                            stroke-width="1"
+                        />
+
+                        <text
+                            x="332"
+                            y="105"
+                            text-anchor="middle"
+                            font-size="11"
+                            font-family="var(--font-family-mono)"
+                            fill="var(--color-measurement)"
+                            transform="rotate(-90 332 105)"
+                        >
+                            80 cm
+                        </text>
+
+                        <!-- Confirmación -->
+
+                        <circle
+                            cx="180"
+                            cy="105"
+                            r="21"
+                            fill="var(--color-success-light)"
+                            stroke="var(--color-success)"
+                            stroke-width="1.5"
+                        />
+
+                        <path
+                            d="M170 105L177 112L190 98"
+                            fill="none"
+                            stroke="var(--color-success-text)"
+                            stroke-width="3"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"
+                        />
+                    </svg>
+
+                    <span class="mode-visual-status badge badge-success">
+                        <span class="icon-mask icon-check icon-sm" aria-hidden="true"></span>
+
+                        El objeto cabe
+                    </span>
+                </div>
+
+                <div class="mode-card-content">
+                    <div class="mode-card-icon">
+                        <span class="icon-mask icon-ruler icon-lg" aria-hidden="true"></span>
+                    </div>
+
+                    <h3 class="mode-card-title">Comprobación rápida</h3>
+
+                    <p class="mode-card-description">
+                        Introduce las medidas de un objeto y del espacio disponible. Descubre al
+                        instante si cabe y cuánto espacio te sobra.
+                    </p>
+
+                    <ul class="mode-card-features">
+                        <li>
+                            <span class="icon-mask icon-check icon-sm" aria-hidden="true"></span>
+                            Resultado inmediato
+                        </li>
+
+                        <li>
+                            <span class="icon-mask icon-check icon-sm" aria-hidden="true"></span>
+                            Comprobación de orientaciones
+                        </li>
+
+                        <li>
+                            <span class="icon-mask icon-check icon-sm" aria-hidden="true"></span>
+                            Sin necesidad de crear un proyecto
+                        </li>
+                    </ul>
+
+                    <a class="btn mode-card-button" href="#comprobacion" data-view="comprobacion">
+                        Comprobar ahora
+
+                        <span class="icon-mask icon-arrow-right" aria-hidden="true"></span>
+                    </a>
+                </div>
+            </article>
+
+            <!-- Planificador visual -->
+
+            <article class="mode-card mode-card-planner">
+                <div class="mode-card-visual">
+                    <span class="mode-card-badge"> Crea y experimenta </span>
+
+                    <svg class="mode-illustration" viewBox="0 0 360 200" aria-hidden="true">
+                        <!-- Espacio -->
+
+                        <rect
+                            x="65"
+                            y="25"
+                            width="230"
+                            height="150"
+                            rx="4"
+                            fill="var(--color-space)"
+                            stroke="var(--color-space-border)"
+                            stroke-width="2"
+                        />
+
+                        <!-- Objeto superior izquierdo -->
+
+                        <rect
+                            x="76"
+                            y="36"
+                            width="85"
+                            height="105"
+                            rx="4"
+                            fill="var(--color-object)"
+                            stroke="var(--color-object-border)"
+                            stroke-width="1.5"
+                        />
+
+                        <!-- Almohadas -->
+
+                        <rect
+                            x="82"
+                            y="42"
+                            width="33"
+                            height="23"
+                            rx="3"
+                            fill="var(--color-space)"
+                        />
+
+                        <rect
+                            x="122"
+                            y="42"
+                            width="33"
+                            height="23"
+                            rx="3"
+                            fill="var(--color-space)"
+                        />
+
+                        <!-- Escritorio -->
+
+                        <rect
+                            x="205"
+                            y="36"
+                            width="78"
+                            height="36"
+                            rx="3"
+                            fill="var(--color-object)"
+                            stroke="var(--color-object-border)"
+                            stroke-width="1.5"
+                        />
+
+                        <!-- Silla -->
+
+                        <rect
+                            x="230"
+                            y="82"
+                            width="28"
+                            height="28"
+                            rx="7"
+                            fill="var(--color-primary-light)"
+                            stroke="var(--color-object-border)"
+                        />
+
+                        <!-- Armario seleccionado -->
+
+                        <rect
+                            x="247"
+                            y="122"
+                            width="36"
+                            height="42"
+                            rx="3"
+                            fill="var(--color-object-selected)"
+                            stroke="var(--color-selection)"
+                            stroke-width="2"
+                        />
+
+                        <!-- Puntos de selección -->
+
+                        <g
+                            fill="var(--color-space)"
+                            stroke="var(--color-selection)"
+                            stroke-width="1.5"
+                        >
+                            <rect x="244" y="119" width="6" height="6" />
+                            <rect x="280" y="119" width="6" height="6" />
+                            <rect x="244" y="161" width="6" height="6" />
+                            <rect x="280" y="161" width="6" height="6" />
+                        </g>
+
+                        <!-- Guías de alineación -->
+
+                        <path
+                            d="M265 113V168 M238 143H290"
+                            fill="none"
+                            stroke="var(--color-guide)"
+                            stroke-width="1"
+                            stroke-dasharray="3 3"
+                        />
+                    </svg>
+
+                    <span class="mode-visual-status badge badge-primary">
+                        <span class="icon-mask icon-grid icon-sm" aria-hidden="true"></span>
+
+                        Vista de ejemplo
+                    </span>
+                </div>
+
+                <div class="mode-card-content">
+                    <div class="mode-card-icon">
+                        <span class="icon-mask icon-grid icon-lg" aria-hidden="true"></span>
+                    </div>
+
+                    <h3 class="mode-card-title">Planificador visual</h3>
+
+                    <p class="mode-card-description">
+                        Crea un espacio a escala, añade tus objetos y experimenta con diferentes
+                        distribuciones hasta encontrar la que mejor encaje.
+                    </p>
+
+                    <ul class="mode-card-features">
+                        <li>
+                            <span class="icon-mask icon-check icon-sm" aria-hidden="true"></span>
+                            Editor interactivo en 2D
+                        </li>
+
+                        <li>
+                            <span class="icon-mask icon-check icon-sm" aria-hidden="true"></span>
+                            Detección de colisiones
+                        </li>
+
+                        <li>
+                            <span class="icon-mask icon-check icon-sm" aria-hidden="true"></span>
+                            Guardado de distribuciones
+                        </li>
+                    </ul>
+
+                    <a
+                        class="btn mode-card-button"
+                        href="#nuevo-proyecto"
+                        data-view="nuevo-proyecto"
+                    >
+                        Crear distribución
+
+                        <span class="icon-mask icon-arrow-right" aria-hidden="true"></span>
+                    </a>
+                </div>
+            </article>
+        </div>
+    </section>
+</body>

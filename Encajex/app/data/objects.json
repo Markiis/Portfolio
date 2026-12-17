@@ -1,0 +1,38 @@
+{
+    "Dormitorio": [
+        ["Cama doble", 150, 200],
+        ["Cama individual", 90, 190],
+        ["Mesilla", 45, 40],
+        ["Armario", 180, 60],
+        ["Cómoda", 100, 45],
+        ["Cuna", 65, 125]
+    ],
+    "Salón": [
+        ["Sofá", 210, 90],
+        ["Sillón", 85, 85],
+        ["Mesa de centro", 110, 55],
+        ["Mueble de TV", 160, 40],
+        ["Estantería", 80, 30],
+        ["Mesa de comedor", 150, 90]
+    ],
+    "Oficina": [
+        ["Escritorio", 120, 60],
+        ["Silla", 50, 50],
+        ["Cajonera", 40, 55],
+        ["Impresora", 45, 35]
+    ],
+    "Cocina y baño": [
+        ["Lavadora", 60, 60],
+        ["Nevera", 70, 70],
+        ["Lavabo", 60, 45],
+        ["Ducha", 90, 90]
+    ],
+    "Transporte": [
+        ["Maleta", 70, 45],
+        ["Caja", 40, 30],
+        ["Bicicleta", 180, 60],
+        ["Palé", 120, 80],
+        ["Coche", 430, 180],
+        ["Mochila", 35, 25]
+    ]
+}

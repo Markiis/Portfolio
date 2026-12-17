@@ -1,0 +1,146 @@
+<section class="page-view" id="editor-view" data-page="editor" hidden>
+    <div class="page-header">
+        <a class="page-back" href="#proyectos">
+            <span class="icon-mask icon-arrow-left icon-sm" aria-hidden="true"></span>
+            Mis proyectos
+        </a>
+
+        <h1 class="page-title">Planificador visual</h1>
+
+        <p class="page-description">Organiza tus objetos y encuentra una distribución adecuada.</p>
+    </div>
+
+    <div id="workspace"></div>
+    <template id="editor-controls"
+        ><div class="tools">
+            <button class="btn btn-secondary" id="ed-undo">
+                <span class="icon-mask icon-sm icon-undo" aria-hidden="true"></span>Deshacer</button
+            ><button class="btn btn-secondary" id="ed-redo">
+                <span class="icon-mask icon-sm icon-redo" aria-hidden="true"></span>Rehacer</button
+            ><button class="btn btn-secondary" id="ed-less" aria-label="Alejar">
+                <span class="icon-mask icon-sm icon-zoom-out" aria-hidden="true"></span></button
+            ><button class="btn btn-secondary" id="ed-more" aria-label="Acercar">
+                <span class="icon-mask icon-sm icon-zoom-in" aria-hidden="true"></span></button
+            ><button class="btn btn-secondary" id="ed-fit">Ajustar vista</button
+            ><label
+                >Rejilla (cm)
+                <input
+                    id="ed-step"
+                    type="number"
+                    min="0"
+                    max="100000"
+                    value="10"
+                    step=".1" /></label
+            ><label><input id="ed-snap" type="checkbox" /> Ajustar a rejilla</label
+            ><span id="ed-saved"></span>
+        </div>
+        <div class="studio">
+            <div>
+                <div
+                    id="ed-board"
+                    role="group"
+                    aria-describedby="ed-selection ed-instructions"
+                    tabindex="0"
+                    aria-label="Plano interactivo"
+                ></div>
+                <span class="sr-only" id="ed-selection" role="status" aria-atomic="true"></span>
+                <p role="status" id="ed-status"></p>
+                <p class="form-hint" id="ed-instructions">
+                    Arrastra el fondo o usa Ctrl y las flechas para desplazar la vista. Flechas para
+                    mover, Mayús para pasos de 10 cm, R para girar. Las coordenadas parten de la
+                    esquina superior izquierda.
+                </p>
+                <div id="ed-extra">
+                    <div class="tools" id="ed-auto">
+                        <label
+                            >Separación (cm)
+                            <input
+                                class="form-control"
+                                type="number"
+                                value="0"
+                                min="0"
+                                max="100000"
+                                required
+                                step=".1" /></label
+                        ><label><input type="checkbox" checked /> Permitir giros</label
+                        ><button class="btn btn-primary">Encaje automático</button
+                        ><span role="status"></span>
+                        <dialog class="card" aria-labelledby="plan-title">
+                            <h2 id="plan-title">Propuesta</h2>
+                            <p class="sr-only" role="status" aria-atomic="true"></p>
+                            <div></div>
+                            <form method="dialog" class="tools">
+                                <button type="button" class="btn btn-secondary">Otra opción</button
+                                ><button class="btn btn-secondary">Descartar</button
+                                ><button class="btn btn-primary" type="button">Aplicar</button>
+                            </form>
+                        </dialog>
+                    </div>
+                    <div class="tools" id="ed-export">
+                        <strong>Exportar plano</strong><button class="btn btn-secondary">SVG</button
+                        ><button class="btn btn-secondary">PNG</button
+                        ><button class="btn btn-secondary">JSON</button>
+                    </div>
+                </div>
+            </div>
+            <aside class="card page-stack">
+                <details open>
+                    <summary>Añadir objeto</summary>
+                    <div id="ed-catalog">
+                        <input
+                            class="form-control"
+                            type="search"
+                            placeholder="Buscar objeto…"
+                            aria-label="Buscar objeto"
+                        /><select class="form-control" aria-label="Categoría">
+                            <option value="">Todas las categorías</option></select
+                        ><select class="form-control" aria-label="Objeto"></select
+                        ><button disabled class="btn btn-primary">Añadir al plano</button
+                        ><small>Medidas orientativas en cm</small>
+                    </div>
+                    <button class="btn btn-secondary" id="ed-add">
+                        <span class="icon-mask icon-sm icon-plus" aria-hidden="true"></span
+                        >Personalizado
+                    </button>
+                </details>
+                <label
+                    >Objetos<select
+                        class="form-control"
+                        aria-label="Objeto seleccionado"
+                        id="ed-list"
+                    ></select
+                ></label>
+                <details open id="ed-details">
+                    <summary>Propiedades · cm</summary>
+                    <div id="ed-fields"></div>
+                    <div class="tools">
+                        <button class="btn btn-secondary" id="ed-rotate">
+                            <span class="icon-mask icon-sm icon-rotate" aria-hidden="true"></span
+                            >Girar 90°</button
+                        ><button class="btn btn-secondary" id="ed-lock">Bloquear</button
+                        ><button class="btn btn-secondary" id="ed-copy">Duplicar</button
+                        ><button class="btn btn-secondary" id="ed-delete">
+                            <span class="icon-mask icon-sm icon-trash" aria-hidden="true"></span
+                            >Eliminar
+                        </button>
+                    </div>
+                    <label
+                        >Alinear al espacio<select
+                            class="form-control"
+                            id="ed-align"
+                            aria-label="Alinear al espacio"
+                        >
+                            <option value="">Elegir borde…</option>
+                            <option>Izquierda</option>
+                            <option>Centro horizontal</option>
+                            <option>Derecha</option>
+                            <option>Arriba</option>
+                            <option>Centro vertical</option>
+                            <option>Abajo</option>
+                        </select></label
+                    >
+                </details>
+            </aside>
+        </div></template
+    >
+</section>

@@ -1,0 +1,128 @@
+<section class="home-section" id="home-projects">
+    <div class="recent-section-header">
+        <div class="home-section-header">
+            <span class="home-section-eyebrow"> TU ESPACIO DE TRABAJO </span>
+
+            <h2 class="home-section-title">Tus proyectos recientes</h2>
+
+            <p class="home-section-description">
+                Continúa donde lo dejaste y recupera tus distribuciones.
+            </p>
+        </div>
+
+        <a class="btn btn-secondary" href="#proyectos" data-view="proyectos">
+            Ver todos
+
+            <span class="icon-mask icon-arrow-right" aria-hidden="true"></span>
+        </a>
+    </div>
+
+    <!-- Estado vacío -->
+
+    <div class="recent-empty" id="recent-empty">
+        <div class="recent-empty-visual" aria-hidden="true">
+            <svg class="recent-empty-illustration" viewBox="0 0 240 180">
+                <!-- Plano de fondo -->
+
+                <rect
+                    x="35"
+                    y="15"
+                    width="145"
+                    height="120"
+                    rx="10"
+                    fill="var(--color-primary-light)"
+                    stroke="var(--color-border)"
+                    stroke-width="2"
+                    transform="rotate(-8 107 75)"
+                />
+
+                <!-- Plano principal -->
+
+                <rect
+                    x="55"
+                    y="30"
+                    width="150"
+                    height="120"
+                    rx="10"
+                    fill="var(--color-surface)"
+                    stroke="var(--color-object-border)"
+                    stroke-width="2"
+                />
+
+                <!-- Cuadrícula -->
+
+                <path
+                    d="M75 50H185 M75 70H185 M75 90H185
+                       M75 110H185 M75 130H185
+                       M75 50V130 M95 50V130 M115 50V130
+                       M135 50V130 M155 50V130 M175 50V130"
+                    fill="none"
+                    stroke="var(--color-grid)"
+                    stroke-width="1"
+                />
+
+                <!-- Espacio -->
+
+                <rect
+                    x="75"
+                    y="50"
+                    width="110"
+                    height="80"
+                    rx="3"
+                    fill="none"
+                    stroke="var(--color-object-border)"
+                    stroke-width="1.5"
+                    stroke-dasharray="5 4"
+                />
+
+                <!-- Botón añadir -->
+
+                <circle cx="130" cy="90" r="23" fill="var(--color-primary)" />
+
+                <path
+                    d="M130 79V101 M119 90H141"
+                    fill="none"
+                    stroke="#fff"
+                    stroke-width="3"
+                    stroke-linecap="round"
+                />
+
+                <!-- Elementos decorativos -->
+
+                <circle cx="25" cy="55" r="5" fill="var(--color-primary-soft)" />
+
+                <circle cx="218" cy="122" r="4" fill="var(--color-primary-soft)" />
+
+                <path
+                    d="M35 145V159 M28 152H42"
+                    stroke="var(--color-object-border)"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                />
+            </svg>
+        </div>
+
+        <h3 class="recent-empty-title">Todo empieza con un espacio</h3>
+
+        <p class="recent-empty-description">
+            Todavía no tienes proyectos guardados. Crea tu primera distribución y descubre todas las
+            posibilidades de tu espacio.
+        </p>
+
+        <a class="btn btn-primary" href="#nuevo-proyecto" data-view="nuevo-proyecto">
+            <span class="icon-mask icon-plus" aria-hidden="true"></span>
+
+            Crear mi primer proyecto
+        </a>
+
+        <span class="recent-empty-privacy">
+            <span class="icon-mask icon-lock icon-sm" aria-hidden="true"></span>
+
+            Tus proyectos se almacenan en tu dispositivo.
+        </span>
+    </div>
+
+    <!-- Proyectos guardados -->
+
+    <div class="recent-grid" id="recent-grid" hidden></div>
+</section>
