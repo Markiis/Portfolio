@@ -6,7 +6,7 @@
 
 Organiza y busca documentos sin subirlos a la nube. La aplicación funciona sin conexión y permite crear copias de seguridad cifradas.
 
-[Ver proyecto](https://mlvportfolio.kesug.com/encuentralo/) · [Descargar ZIP](https://github.com/Markiis/Encuentralo/releases/download/v1.0.0/Encuentralo-v1.0.0.zip) · [GitHub](https://github.com/Markiis/Encuentralo)
+[Ver proyecto](https://mlvportfolio.kesug.com/encuentralo/) · [Abrir Aplicación](https://markiis.github.io/Encuentralo/) · [GitHub](https://github.com/Markiis/Encuentralo)
 
 ## 02 · Encajex
 
@@ -14,4 +14,4 @@ Organiza y busca documentos sin subirlos a la nube. La aplicación funciona sin 
 
 ¿Cabe un escritorio junto a la cama? Prueba distintas distribuciones en un plano a escala, detecta si los muebles se solapan y compara alternativas sin moverlos de sitio.
 
-[Ver proyecto](https://mlvportfolio.kesug.com/proyectos/#encajex) · [Descargar ZIP](https://github.com/Markiis/Encajex/releases/download/v1.2.0/Encajex-v1.2.0.zip) · [GitHub](https://github.com/Markiis/Encajex)
+[Ver proyecto](https://mlvportfolio.kesug.com/encajex/) · [Abrir Aplicación](https://markiis.github.io/Encajex/) · [GitHub](https://github.com/Markiis/Encajex)
