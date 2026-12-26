@@ -22,4 +22,4 @@ Organiza y busca documentos sin subirlos a la nube. La aplicación funciona sin 
 
 Un concurso de televisión para jugar en casa: la pantalla grande hace de plató y cada persona participa con su móvil. La versión web se juega por equipos con un solo dispositivo, sin instalar nada ni registrarse.
 
-[Ver una partida](https://markiis.github.io/Jaleoo/demo.html) · [Abrir Aplicación](https://markiis.github.io/Jaleoo/) · [GitHub](https://github.com/Markiis/Jaleoo)
+[Ver proyecto](https://mlvportfolio.kesug.com/jaleoo/) · [Ver una partida](https://markiis.github.io/Jaleoo/demo.html) · [Abrir Aplicación](https://markiis.github.io/Jaleoo/) · [GitHub](https://github.com/Markiis/Jaleoo)
